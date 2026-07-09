@@ -1,0 +1,7 @@
+model_id: "HuggingFaceTB/SmolLM-135M"   # tiny model for testing; replace with your preferred LLM
+adapter_every: 1                         # inject adapter into every layer (for max capacity with small model)
+log_dir: "./local_logs"                  # folder with .json chat files
+text_dir: "./my_documents"               # optional folder of .txt files to learn from
+weights_path: "memory_adapters.pt"
+idle_percent: 5
+idle_minutes: 10
